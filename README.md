@@ -24,8 +24,8 @@ Este proyecto contiene una serie de archivos que cubren los fundamentos de Pytho
 - `13-mini_project.py`: Mini proyecto integrador de los conceptos aprendidos.
 
 ### 2. Condicionales
-- 
-- 
+- `01-if_conditional.py`: Uso de la condicional if y else.
+
 
 ## Cómo usar este proyecto
 
